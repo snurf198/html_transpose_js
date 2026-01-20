@@ -1,0 +1,36 @@
+{
+  "name": "html-transpose-js",
+  "version": "1.0.0",
+  "description": "HTML 테이블의 행과 열을 전치(transpose)하는 JavaScript 라이브러리 (WebAssembly)",
+  "main": "src/index.js",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js",
+    "./wasm": "./pkg/html_transpose_wasm.js"
+  },
+  "files": [
+    "src",
+    "pkg"
+  ],
+  "scripts": {
+    "build": "wasm-pack build --target web --out-dir pkg",
+    "build:nodejs": "wasm-pack build --target nodejs --out-dir pkg-node",
+    "build:bundler": "wasm-pack build --target bundler --out-dir pkg-bundler",
+    "test": "node test/test.js",
+    "test:wasm": "wasm-pack test --headless --firefox"
+  },
+  "keywords": [
+    "html",
+    "transpose",
+    "table",
+    "matrix",
+    "rowspan",
+    "colspan",
+    "webassembly",
+    "wasm"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}
